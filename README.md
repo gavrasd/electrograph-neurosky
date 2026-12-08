@@ -1,10 +1,24 @@
 # <img src="egns-logo.png" width="40" height="40" alt=""> ElectroGraph NeuroSky (EGNS)
 
+[![Release](https://img.shields.io/github/v/release/gavrasd/electrograph_neurosky)](https://github.com/gavrasd/electrograph_neurosky/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-green)](EGNS/Main.resx#L226-L234)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![EEG](https://img.shields.io/badge/EEG-512%20Hz-purple)
+[![Downloads](https://img.shields.io/github/downloads/gavrasd/electrograph_neurosky/total)](https://github.com/gavrasd/electrograph_neurosky/releases)
+
 ElectroGraph NeuroSky is a Windows desktop application for recording and reviewing single-channel EEG from the **NeuroSky MindWave Mobile 2**. It records the raw signal at 512 Hz and can capture webcam video alongside it. During review, you can check whether a spike in the EEG coincided with a blink on camera and inspect the frequency spectrum at that point.
 
 [![EGNS Review window with stacked EEG traces, a spectrogram, and a webcam frame](egns-review.webp)](egns-review.webp)
 
 *The red markers on the raw trace flag detected artifacts. The spectrogram and webcam view on the right show the same recording.*
+
+## Download
+
+[![Download latest release](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge&logo=github)](https://github.com/gavrasd/electrograph_neurosky/releases/latest)
+
+ElectroGraph NeuroSky is available for Windows.
+
+Visit the Releases page to download the latest version.
 
 ## Build and run
 
@@ -48,3 +62,7 @@ I would like to thank **Dr. Norbert Csík**, Associate Professor, for supervisin
 ## License
 
 EGNS is released under the MIT License. Copyright © 2026 Dávid Patrik Gávrás. Third-party components have their own license terms. [License text](EGNS/Main.resx#L226-L234)
+
+## Feedback
+
+Your feedback is welcome. If you encounter a bug, have a suggestion, or would like to provide other feedback, please contact: [info@rinf.net](mailto:info@rinf.net).
